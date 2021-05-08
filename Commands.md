@@ -1,19 +1,35 @@
-
-
 # Commands
 
 This script provides you with a set of commands to share your FACEIT information with your viewers.
 
 - [Commands](#commands)
+  * [General Messages](#general-messages)
+    + [Text Arguments](#text-arguments)
   * [Elo Check Command](#elo-check-command)
     + [Parameters](#parameters)
-    + [Text Arguments](#text-arguments)
+    + [Text Arguments](#text-arguments-1)
   * [Start Faceit Session Command](#start-faceit-session-command)
     + [Parameters](#parameters-1)
-    + [Text Arguments](#text-arguments-1)
+    + [Text Arguments](#text-arguments-2)
   * [Session Check Command](#session-check-command)
     + [Parameters](#parameters-2)
-    + [Text Arguments](#text-arguments-2)
+    + [Text Arguments](#text-arguments-3)
+
+
+## General Messages
+**Script Settings Tab: GENERAL MESSAGES**
+| Label | Type | Description | Default | Mandatory | | :----------------------: | :--: | :---------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------: | :-------: | | Permission Error Message | text | The message an user will receive if he has no permission to use a command | $username, gotcha! You don't have permission to use $command | **YES** | | Cooldown Message | text | The message an user will receive if the command is on user or global cooldown | $username, not too fast! You need to wait $cooldownTimer seconds till you can use $command again | **YES** |
+### Text Arguments
+
+You see there are some $args in the default texts, you can use them in your own custom messages they are parsed as follows.
+
+|    Argument    |                             Description                             |
+| :------------: | :-----------------------------------------------------------------: |
+|    $username   |                  The user that invoked this command                 |
+|    $command    |                  The command that has been invoked                  |
+| $cooldownTimer | The time (in seconds) the user has to wait to use the command again |
+
+
 
 ## Elo Check Command
 
@@ -96,3 +112,4 @@ You see there are some $args in the default texts, you can use them in your own 
 |  $won_matches  |      The number of matches won on the current session     |
 |  $lost_matches |     The number of matches lost on the current session     |
 |  $elo_balance  |              The elo balance for the session              |
+
