@@ -1,3 +1,5 @@
+
+
 # Commands
 
 This script provides you with a set of commands to share your FACEIT information with your viewers.
@@ -18,7 +20,10 @@ This script provides you with a set of commands to share your FACEIT information
 
 ## General Messages
 **Script Settings Tab: GENERAL MESSAGES**
-| Label | Type | Description | Default | Mandatory | | :----------------------: | :--: | :---------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------: | :-------: | | Permission Error Message | text | The message an user will receive if he has no permission to use a command | $username, gotcha! You don't have permission to use $command | **YES** | | Cooldown Message | text | The message an user will receive if the command is on user or global cooldown | $username, not too fast! You need to wait $cooldownTimer seconds till you can use $command again | **YES** |
+| Label | Type | Description | Default | Mandatory |
+| :----------------------: | :--: | :---------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------: | :-------: | 
+| Permission Error Message | text | The message an user will receive if he has no permission to use a command | $username, gotcha! You don't have permission to use $command | **YES** |
+| Cooldown Message | text | The message an user will receive if the command is on user or global cooldown | $username, not too fast! You need to wait $cooldownTimer seconds till you can use $command again | **YES** |
 ### Text Arguments
 
 You see there are some $args in the default texts, you can use them in your own custom messages they are parsed as follows.
