@@ -4,6 +4,7 @@ A simple script to integrate your Chatbot with your FaceIt stats.
 ## Table of Contents
 
  - [Home](#)
+ - [Installation](./installation)
   
 ## About this wiki
 Welcome to the **FaceIt Integration** script for **Streamlabs Chatbot** *wiki* page!
