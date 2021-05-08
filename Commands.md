@@ -4,6 +4,7 @@ This script provides you with a set of commands to share your FACEIT information
 - [Commands](#commands)
   * [Elo Check Command](#elo-check-command)
     + [Parameters](#parameters)
+    + [Text Arguments](#text-arguments)
 
 ## Elo Check Command
 
