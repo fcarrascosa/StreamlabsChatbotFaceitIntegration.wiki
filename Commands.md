@@ -50,7 +50,7 @@ This command prompts a message with the FACEIT Elo and FACEIT Level of the reque
 | Specific User | text | _This field should only be filled when using the user_specific permission_. The user that **can** use this script | _none_ | **NO** |
 | User Cooldown | slider | How long the command should go on cooldown for (in seconds) | 30 | **YES** |
 | Message | text | The message that will be sent to chat when using the command. | $username, the Faceit ELO for $player is $elo that makes him level $level. | **YES** |
-| Error Message | text | The message that will be sent to chat when using the command and there's an error. | | **YES** |
+| Error Message | text | The message that will be sent to chat when using the command and there's an error. |Nice try, $username, but $player's ELO is under a rock, 'cause I can't find it. | **YES** |
 
 ### Text Arguments
 
