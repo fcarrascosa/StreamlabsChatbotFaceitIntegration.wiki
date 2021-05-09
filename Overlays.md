@@ -1,4 +1,5 @@
 
+
 # Overlays
 
 This script provides some HTML overlays to integrate with your favourite streaming software and display information on screen.
@@ -288,5 +289,49 @@ main {
   
 #matchesWon .value, #matchesLost .value {  
   font-size: 2.1875em;  
+}
+```
+
+#### Show/Hide Effect
+
+If you don't want to show the information at all times? You can add this snippet to the CSS displayed above and your overlay will appear and disappear from time to time in your OBS.
+
+```css
+main {  
+  animation: showHide linear 150s infinite;  
+}  
+  
+@keyframes showHide {  
+  0% {  
+  opacity: 0;  
+  }  
+  
+  20% {  
+  opacity: 0;  
+  }  
+  
+  39% {  
+  opacity: 0;  
+  }  
+  
+  40% {  
+  opacity: 1;  
+  }  
+  
+  59% {  
+  opacity: 1;  
+  }  
+  
+  60% {  
+  opacity: 0;  
+  }  
+  
+  80% {  
+  opacity: 0;  
+  }  
+  
+  100% {  
+  opacity: 0;  
+  }  
 }
 ```
