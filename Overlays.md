@@ -12,6 +12,7 @@ This script provides some HTML overlays to integrate with your favourite streami
       - [Theming](#theming)
         * [Vertical](#vertical)
         * [Horizontal](#horizontal)
+      - [Show/Hide Effect](#show-hide-effect)
 
 ## How to use Overlays
 
