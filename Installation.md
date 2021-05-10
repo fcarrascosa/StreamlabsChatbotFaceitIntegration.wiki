@@ -54,7 +54,7 @@ You will be prompted with a form asking you which type of API Key you want to cr
 
 ![FACEIT Developer Portal Screenshot](https://via.placeholder.com/800x300?text=FACEIT+App+Details+API+KEYS+Add+Api+Key+Form+Screenshot)
 
-You will be redirected again to your API Keys overview. Refresh the page and y7ou will see your API Key.
+You will be redirected again to your API Keys overview. Refresh the page and you will see your API Key.
 
 ![FACEIT Developer Portal Screenshot](https://via.placeholder.com/800x300?text=FACEIT+App+Details+API+KEYS+Add+Api+Key+Screenshot)
 
